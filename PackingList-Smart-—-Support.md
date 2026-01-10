@@ -1,5 +1,5 @@
 <body>
-  <p>Need help? Contact: <a href="mailto:support@vlkbst.com">bostanci.volkan@gmail.com</a></p>
+  <p>Need help? Contact: <a href="mailto:bostanci.volkan@gmail.com">bostanci.volkan@gmail.com</a></p>
 
   <h2>FAQ</h2>
   <ul>
