@@ -8,10 +8,5 @@
     <li><b>Offline:</b> The app works without internet (airplane mode supported).</li>
     <li><b>Premium:</b> Lifetime purchase unlocks unlimited trips.</li>
   </ul>
-
-  <p>
-    <a href="./privacy.html">Privacy Policy</a> ·
-    <a href="./terms.html">Terms</a>
-  </p>
 </body>
 </html>
