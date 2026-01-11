@@ -1,6 +1,6 @@
 # Privacy Policy — PackingList Smart
 
-**Effective date:** 2026-01-10
+**Effective date:** 2026-01-11
 
 PackingList Smart (“the app”) is an offline travel packing checklist app. 
 This Privacy Policy explains what information is processed when you use the app and how it is used.
@@ -12,7 +12,7 @@ This Privacy Policy explains what information is processed when you use the app 
 
 ## Who is responsible (Controller)
 The developer of PackingList Smart is responsible for the processing described in this policy.  
-Contact: bostanci.volkan@gmail.com
+Contact: support@volkanlabs.com
 
 ## Information processed
 
